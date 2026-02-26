@@ -1,0 +1,26 @@
+# Python core
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+.env
+venv/
+
+# Testing & Coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.cache/
+!coverage.xml
+
+# Type checking
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

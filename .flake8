@@ -1,0 +1,4 @@
+max-line-length = 119
+exclude = .git,__pycache__,.venv
+per-file-ignores =
+    __init__.py: F401
